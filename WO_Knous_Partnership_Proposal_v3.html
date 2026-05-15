@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Orthodontics × Dr. Jeremy Knous — Health & Wellness Partnership</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #1a2744;
+      --navy-deep: #0f1a30;
+      --gold: #c8a45e;
+      --gold-light: #e8cc94;
+      --coral: #c45d4e;
+      --aqua: #4a9fb5;
+      --aqua-light: #a8d8e8;
+      --salmon: #e8927c;
+      --white: #fafaf8;
+      --off-white: #f2efe8;
+      --slate: #6b7a8d;
+      --light-rule: rgba(200,164,94,0.22);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--off-white);
+      color: var(--navy);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ─── HEADER ─── */
+    .header {
+      background: var(--navy-deep);
+      padding: 60px 64px 52px;
+      position: relative;
+      overflow: hidden;
+    }
+    .header::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 360px; height: 360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,164,94,0.18) 0%, transparent 70%);
+    }
+    .header::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; left: 120px;
+      width: 240px; height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(74,159,181,0.12) 0%, transparent 70%);
+    }
+    .header-inner { position: relative; z-index: 1; max-width: 860px; }
+    .practice-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    .header h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(46px, 6vw, 76px);
+      line-height: 1.0;
+      color: var(--white);
+      letter-spacing: 1px;
+      margin-bottom: 22px;
+    }
+    .header h1 span { color: var(--gold); }
+    .header-sub {
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: 19px;
+      color: var(--aqua-light);
+      max-width: 600px;
+      line-height: 1.55;
+    }
+    .header-meta {
+      margin-top: 36px;
+      display: flex;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 3px; }
+    .meta-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--slate); }
+    .meta-value { font-size: 15px; font-weight: 500; color: var(--gold-light); }
+
+    /* ─── CONTENT ─── */
+    .content { max-width: 880px; margin: 0 auto; padding: 60px 44px 88px; }
+
+    .section-label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: var(--aqua);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 34px;
+      letter-spacing: 1px;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+    .section-divider {
+      width: 52px; height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin-bottom: 30px;
+    }
+    section { margin-bottom: 68px; }
+
+    p.body-text {
+      font-size: 15.5px;
+      color: var(--slate);
+      line-height: 1.85;
+      max-width: 720px;
+    }
+
+    /* ─── OPEN LETTER ─── */
+    .letter-card {
+      background: var(--navy);
+      border-radius: 18px;
+      padding: 48px 52px;
+      position: relative;
+      overflow: hidden;
+    }
+    .letter-card::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; right: -40px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(74,159,181,0.12) 0%, transparent 70%);
+    }
+    .letter-salutation {
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .letter-body {
+      font-size: 15.5px;
+      color: rgba(250,250,248,0.85);
+      line-height: 1.85;
+      position: relative;
+      z-index: 1;
+    }
+    .letter-body p + p { margin-top: 18px; }
+    .letter-body strong { color: var(--gold-light); font-weight: 600; }
+    .letter-sig {
+      margin-top: 32px;
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: var(--aqua-light);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ─── VALUE CALLOUT ─── */
+    .value-callout {
+      background: linear-gradient(135deg, rgba(200,164,94,0.12), rgba(74,159,181,0.08));
+      border: 1.5px solid rgba(200,164,94,0.35);
+      border-radius: 14px;
+      padding: 32px 36px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .value-icon {
+      font-size: 44px;
+    }
+    .value-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 1px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .value-text {
+      font-size: 15px;
+      color: var(--slate);
+      line-height: 1.75;
+    }
+
+    /* ─── BIO ─── */
+    .bio-card {
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 40px 44px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 36px;
+      align-items: start;
+      position: relative;
+      overflow: hidden;
+    }
+    .bio-card::after {
+      content: '';
+      position: absolute;
+      bottom: -30px; right: -30px;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(74,159,181,0.15) 0%, transparent 70%);
+    }
+    .bio-avatar {
+      width: 84px; height: 84px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--aqua), var(--navy-deep));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 30px; color: var(--white);
+      flex-shrink: 0;
+      border: 3px solid var(--gold);
+    }
+    .bio-name { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--white); letter-spacing: 1px; margin-bottom: 4px; }
+    .bio-title { font-size: 13.5px; color: var(--gold); font-weight: 500; letter-spacing: 0.5px; margin-bottom: 18px; }
+    .bio-text { font-size: 15px; color: rgba(250,250,248,0.82); line-height: 1.78; }
+    .bio-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .bio-tag {
+      background: rgba(74,159,181,0.2);
+      border: 1px solid rgba(74,159,181,0.4);
+      color: var(--aqua-light);
+      font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 4px 13px; border-radius: 100px;
+    }
+
+    /* ─── FOUR PEAKS ─── */
+    .peaks-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .peak-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 30px 22px 26px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .peak-card::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; right: 0; height: 4px;
+    }
+    .peak-card:nth-child(1)::before { background: var(--aqua); }
+    .peak-card:nth-child(2)::before { background: var(--coral); }
+    .peak-card:nth-child(3)::before { background: var(--gold); }
+    .peak-custom::before { background: var(--salmon); }
+    .peak-icon { font-size: 34px; margin-bottom: 12px; }
+    .peak-name { font-family: 'Bebas Neue', sans-serif; font-size: 19px; letter-spacing: 1px; color: var(--navy); margin-bottom: 8px; }
+    .peak-desc { font-size: 13px; color: var(--slate); line-height: 1.65; }
+    .peak-custom {
+      background: var(--navy);
+      border-radius: 14px;
+      padding: 30px 22px 26px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .peak-custom .peak-name { color: var(--gold); }
+    .peak-custom .peak-desc { color: rgba(250,250,248,0.7); }
+
+    /* ─── PHASE TIMELINE ─── */
+    .phase-container { display: flex; flex-direction: column; gap: 0; }
+    .phase-item {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 0;
+      position: relative;
+    }
+    .phase-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      left: 63px; top: 52px; bottom: -1px;
+      width: 2px;
+      background: var(--light-rule);
+    }
+    .phase-marker { display: flex; flex-direction: column; align-items: center; padding-top: 4px; gap: 10px; }
+    .phase-dot {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Bebas Neue', sans-serif; font-size: 17px; color: var(--white);
+      flex-shrink: 0; z-index: 1;
+    }
+    .phase-1 .phase-dot { background: var(--coral); }
+    .phase-2 .phase-dot { background: var(--aqua); }
+    .phase-3 .phase-dot { background: var(--gold); }
+    .phase-4 .phase-dot { background: var(--navy); }
+    .phase-timing { font-size: 10px; letter-spacing: 1px; color: var(--slate); text-transform: uppercase; text-align: center; line-height: 1.4; }
+    .phase-body {
+      background: var(--white); border-radius: 13px;
+      padding: 26px 30px; margin-bottom: 18px; margin-left: 8px;
+    }
+    .phase-title { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; color: var(--navy); margin-bottom: 8px; }
+    .phase-sub { font-size: 13.5px; color: var(--slate); font-style: italic; margin-bottom: 16px; }
+    .phase-list { list-style: none; }
+    .phase-list li {
+      font-size: 14px; color: var(--slate);
+      padding: 7px 0; border-bottom: 1px solid var(--light-rule);
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .phase-list li:last-child { border-bottom: none; }
+    .phase-list li::before { content: '—'; color: var(--gold); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+    /* ─── SESSION TYPES TABLE ─── */
+    .session-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 13px; overflow: hidden; }
+    .session-table th {
+      background: var(--navy); color: var(--gold);
+      font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 2px;
+      text-align: left; padding: 16px 22px;
+    }
+    .session-table td { padding: 15px 22px; font-size: 14px; color: var(--navy); border-bottom: 1px solid var(--light-rule); vertical-align: top; }
+    .session-table tr:last-child td { border-bottom: none; }
+    .session-table tr:nth-child(even) td { background: var(--off-white); }
+    .tag {
+      display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 1.5px;
+      text-transform: uppercase; padding: 3px 10px; border-radius: 100px; white-space: nowrap; margin-bottom: 2px;
+    }
+    .tag-intensive { background: rgba(196,93,78,0.15); color: var(--coral); }
+    .tag-group { background: rgba(74,159,181,0.15); color: var(--aqua); }
+    .tag-ongoing { background: rgba(200,164,94,0.2); color: #9a7c3a; }
+    .tag-seminar { background: rgba(26,39,68,0.1); color: var(--navy); }
+
+    /* ─── CALENDAR CALLOUT ─── */
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .calendar-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 28px 28px;
+    }
+    .calendar-card.featured {
+      background: var(--navy);
+      border: 2px solid var(--gold);
+    }
+    .cal-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--slate); margin-bottom: 8px; }
+    .calendar-card.featured .cal-label { color: rgba(74,159,181,0.8); }
+    .cal-date {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px; letter-spacing: 1px;
+      color: var(--navy); margin-bottom: 4px; line-height: 1.1;
+    }
+    .calendar-card.featured .cal-date { color: var(--gold); }
+    .cal-time { font-size: 15px; font-weight: 500; color: var(--aqua); margin-bottom: 14px; }
+    .calendar-card.featured .cal-time { color: var(--aqua-light); }
+    .cal-desc { font-size: 13.5px; color: var(--slate); line-height: 1.65; }
+    .calendar-card.featured .cal-desc { color: rgba(250,250,248,0.72); }
+    .cal-badge {
+      display: inline-block; margin-top: 14px;
+      background: var(--gold); color: var(--navy);
+      font-family: 'Bebas Neue', sans-serif; font-size: 11px; letter-spacing: 3px;
+      padding: 5px 16px; border-radius: 100px;
+    }
+
+    /* ─── CADENCE ─── */
+    .cadence-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .cadence-card {
+      background: var(--white);
+      border-radius: 13px;
+      padding: 26px 26px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .cadence-dot {
+      width: 52px; height: 52px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; flex-shrink: 0;
+    }
+    .cadence-dot-thu { background: rgba(74,159,181,0.15); }
+    .cadence-dot-fri { background: rgba(200,164,94,0.15); }
+    .cadence-day { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 1px; color: var(--navy); margin-bottom: 4px; }
+    .cadence-window { font-size: 13.5px; font-weight: 600; color: var(--aqua); margin-bottom: 8px; }
+    .cadence-note { font-size: 13px; color: var(--slate); line-height: 1.6; }
+
+    /* ─── RETAINER ─── */
+    .retainer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .retainer-card { background: var(--white); border-radius: 14px; padding: 34px 30px; }
+    .retainer-card.highlight { background: var(--navy); }
+    .retainer-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--slate); margin-bottom: 8px; }
+    .retainer-card.highlight .retainer-label { color: rgba(74,159,181,0.8); }
+    .retainer-amount { font-family: 'Bebas Neue', sans-serif; font-size: 56px; line-height: 1; color: var(--navy); margin-bottom: 4px; }
+    .retainer-card.highlight .retainer-amount { color: var(--gold); }
+    .retainer-period { font-size: 14px; color: var(--slate); margin-bottom: 18px; }
+    .retainer-card.highlight .retainer-period { color: rgba(250,250,248,0.6); }
+    .retainer-includes { list-style: none; }
+    .retainer-includes li {
+      font-size: 14px; color: var(--slate);
+      padding: 7px 0; border-bottom: 1px solid var(--light-rule);
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .retainer-card.highlight .retainer-includes li { color: rgba(250,250,248,0.75); border-bottom-color: rgba(200,164,94,0.15); }
+    .retainer-includes li:last-child { border-bottom: none; }
+    .retainer-includes li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+
+    /* ─── SLACK ─── */
+    .slack-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 36px 40px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .slack-logo {
+      width: 64px; height: 64px;
+      background: #4A154B;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px;
+      flex-shrink: 0;
+    }
+    .slack-title { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; color: var(--navy); margin-bottom: 6px; }
+    .slack-sub { font-size: 13.5px; color: var(--aqua); font-weight: 500; margin-bottom: 14px; }
+    .slack-desc { font-size: 14.5px; color: var(--slate); line-height: 1.78; }
+    .slack-benefits { list-style: none; margin-top: 16px; }
+    .slack-benefits li {
+      font-size: 14px; color: var(--slate);
+      padding: 6px 0; border-bottom: 1px solid var(--light-rule);
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .slack-benefits li:last-child { border-bottom: none; }
+    .slack-benefits li::before { content: '→'; color: var(--aqua); font-weight: 700; flex-shrink: 0; }
+
+    /* ─── SIGNUP ─── */
+    .signup-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 32px 36px;
+    }
+    .signup-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 1px; color: var(--navy); margin-bottom: 8px; }
+    .signup-desc { font-size: 14.5px; color: var(--slate); line-height: 1.75; margin-bottom: 20px; }
+    .signup-options { display: flex; gap: 14px; flex-wrap: wrap; }
+    .signup-option {
+      background: var(--off-white);
+      border: 1.5px solid var(--light-rule);
+      border-radius: 10px;
+      padding: 14px 20px;
+      font-size: 13.5px; color: var(--navy); font-weight: 500;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .signup-option-icon { font-size: 20px; }
+
+    /* ─── PARTICIPATION ─── */
+    .participation-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .part-card { background: var(--white); border-radius: 13px; padding: 26px 22px; text-align: center; }
+    .part-bar-outer { background: var(--off-white); border-radius: 100px; height: 8px; margin: 12px 0 10px; overflow: hidden; }
+    .part-bar-inner { height: 100%; border-radius: 100px; }
+    .bar-high { background: var(--aqua); width: 90%; }
+    .bar-med { background: var(--gold); width: 60%; }
+    .bar-low { background: var(--salmon); width: 30%; }
+    .part-label { font-family: 'Bebas Neue', sans-serif; font-size: 21px; letter-spacing: 1px; color: var(--navy); margin-bottom: 8px; }
+    .part-desc { font-size: 13.5px; color: var(--slate); line-height: 1.65; }
+
+    /* ─── METRICS ─── */
+    .metrics-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .metric-card { background: var(--white); border-radius: 13px; padding: 24px 22px; display: flex; gap: 16px; align-items: flex-start; }
+    .metric-icon { font-size: 30px; flex-shrink: 0; }
+    .metric-name { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 1px; color: var(--navy); margin-bottom: 4px; }
+    .metric-desc { font-size: 13.5px; color: var(--slate); line-height: 1.65; }
+
+    /* ─── NEXT STEPS ─── */
+    .steps-list { counter-reset: steps; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+    .steps-list li {
+      counter-increment: steps;
+      background: var(--white); border-radius: 13px;
+      padding: 24px 26px 24px 76px;
+      position: relative; font-size: 15px; color: var(--navy); line-height: 1.7;
+    }
+    .steps-list li::before {
+      content: counter(steps);
+      position: absolute; left: 20px; top: 50%; transform: translateY(-50%);
+      width: 38px; height: 38px; background: var(--navy); color: var(--gold);
+      font-family: 'Bebas Neue', sans-serif; font-size: 21px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+    }
+    .steps-list li strong { display: block; font-weight: 600; margin-bottom: 3px; }
+
+    /* ─── DISCLAIMER / NOTE ─── */
+    .disclaimer {
+      background: rgba(200,164,94,0.08);
+      border: 1px solid rgba(200,164,94,0.3);
+      border-radius: 11px;
+      padding: 22px 26px;
+      font-size: 14px; color: var(--slate); line-height: 1.7;
+      margin-top: 44px;
+    }
+    .disclaimer strong { color: var(--navy); }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      background: var(--navy-deep);
+      padding: 38px 64px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+    }
+    .footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 21px; color: var(--gold); letter-spacing: 2px; }
+    .footer-note { font-size: 13px; color: var(--slate); font-style: italic; }
+
+    @media (max-width: 680px) {
+      .header { padding: 40px 28px 36px; }
+      .content { padding: 40px 20px 60px; }
+      .peaks-grid, .retainer-grid, .participation-grid, .metrics-grid, .calendar-grid, .cadence-grid { grid-template-columns: 1fr; }
+      .bio-card, .slack-card { grid-template-columns: 1fr; }
+      .value-callout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-inner">
+    <p class="practice-name">White Orthodontics × Dr. Jeremy Knous, Ph.D.</p>
+    <h1>A Health &amp;<br /><span>Wellness</span> Partnership</h1>
+    <p class="header-sub">A concierge consulting program built for the White Ortho team — individualized, evidence-based, and designed to create real and lasting impact for every person in this practice.</p>
+    <div class="header-meta">
+      <div class="meta-item">
+        <span class="meta-label">Practice</span>
+        <span class="meta-value">White Orthodontics — Saginaw, MI</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Consultant</span>
+        <span class="meta-value">Dr. Jeremy Knous, Ph.D.</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Proposed Start</span>
+        <span class="meta-value">Summer 2026</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- OPEN LETTER -->
+  <section>
+    <p class="section-label">A Note to Dr. Knous</p>
+    <h2 class="section-title">Jeremy, Here's Where We're At</h2>
+    <div class="section-divider"></div>
+    <div class="letter-card">
+      <p class="letter-salutation">Dear Jeremy,</p>
+      <div class="letter-body">
+        <p>What you've already done for this team — showing up, sharing your knowledge freely, and building genuine trust before asking for anything in return — is not lost on us. The conversations you've sparked have carried past the walls of this office. Team members are going home and talking to their families differently. That matters.</p>
+        <p>This document is our way of formalizing what we both know can become something meaningful. It reflects the vision we talked through: a concierge-style, individualized health consulting program that meets each person exactly where they are — no judgment, no one-size-fits-all prescription, just real guidance from someone who actually knows what they're talking about.</p>
+        <p>We want to be transparent about a few things. We recognize that <strong>$1,000 per month is exceptional value</strong> for the depth and caliber of what you're offering, and we don't take that lightly. We see this as a partnership — you're helping us build something meaningful for our team, and we hope we're helping you build something meaningful for Four Peaks. We're invested in your success in this space, not just our own.</p>
+        <p>We also want this to work for your schedule and your life. We've proposed some cadence details below — please push back on anything that doesn't work. This is a living document, not a contract handed down from above. We build this together.</p>
+      </div>
+      <p class="letter-sig">— Dr. Blair White & the White Orthodontics team</p>
+    </div>
+  </section>
+
+  <!-- VALUE TRANSPARENCY -->
+  <section>
+    <p class="section-label">Transparency</p>
+    <h2 class="section-title">A Word on Value & Pricing</h2>
+    <div class="section-divider"></div>
+    <div class="value-callout">
+      <div class="value-icon">🤝</div>
+      <div>
+        <p class="value-title">We Know This Is Below Market — And We're Grateful</p>
+        <p class="value-text">
+          A PhD-credentialed health consultant with dual professional certifications, individualized programming for 11–12 people, group seminars, remote access, movement screening, and ongoing coaching would typically command $150–300/hour or $200–400/employee/year in a corporate wellness context. At $1,000/month, Dr. Knous is offering something far more personalized for significantly less than market rate — and doing so intentionally, as an investment in building Four Peaks alongside a practice that genuinely cares about this kind of work.
+          <br /><br />
+          We acknowledge this openly. We are committed to being a true partner in this launch: providing access, feedback, flexibility, and the kind of genuine buy-in that makes this worth his time. And we expect — and want — this to be revisited as Four Peaks grows.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIO -->
+  <section>
+    <p class="section-label">Your Consultant</p>
+    <h2 class="section-title">Dr. Jeremy Knous, Ph.D.</h2>
+    <div class="section-divider"></div>
+    <div class="bio-card">
+      <div>
+        <div class="bio-avatar">JK</div>
+      </div>
+      <div style="position:relative;z-index:1;">
+        <p class="bio-name">Dr. Jeremy Knous</p>
+        <p class="bio-title">Associate Professor of Kinesiology · SVSU &nbsp;|&nbsp; NSCA Certified &nbsp;|&nbsp; ACSM Certified &nbsp;|&nbsp; Founder, Four Peaks Health</p>
+        <p class="bio-text">
+          Dr. Knous earned his Ph.D. in Kinesiology from Michigan State University, where his doctoral research examined the relationship between physical activity, genetic markers, and cardiovascular disease risk factors. He is certified through both the National Strength and Conditioning Association and the American College of Sports Medicine, and reads primary research daily to ensure every recommendation he makes is grounded in evidence — not trends, not influencer culture, not guesswork.
+          <br /><br />
+          His approach is equal parts educator, strategist, and coach. He believes the worst thing we ever created as a society is the chair — and that most chronic health problems trace back to movement, nutrition, and sleep patterns that can be understood, corrected, and built upon. He doesn't train people to exhaustion. He teaches them to understand their own bodies.
+        </p>
+        <div class="bio-tags">
+          <span class="bio-tag">Ph.D. Kinesiology, MSU</span>
+          <span class="bio-tag">NSCA Certified</span>
+          <span class="bio-tag">ACSM Certified</span>
+          <span class="bio-tag">Cardiovascular Health</span>
+          <span class="bio-tag">Movement & Biomechanics</span>
+          <span class="bio-tag">Nutrition & Sleep Science</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR PEAKS -->
+  <section>
+    <p class="section-label">Dr. Knous's Framework</p>
+    <h2 class="section-title">The Four Peaks Model</h2>
+    <div class="section-divider"></div>
+    <p class="body-text" style="margin-bottom:26px;">Dr. Knous structures all consulting work around four pillars. The first three are universal. The fourth is fully customized to each individual — determined together in session one.</p>
+    <div class="peaks-grid">
+      <div class="peak-card">
+        <div class="peak-icon">🏃</div>
+        <p class="peak-name">Movement & Exercise</p>
+        <p class="peak-desc">Skill, technique, and movement pattern work. Building sustainable physical habits grounded in how your body actually moves.</p>
+      </div>
+      <div class="peak-card">
+        <div class="peak-icon">🥗</div>
+        <p class="peak-name">Nutrition</p>
+        <p class="peak-desc">Not dieting — understanding. Practical, research-backed food guidance that fits real lives and builds lasting habits.</p>
+      </div>
+      <div class="peak-card">
+        <div class="peak-icon">😴</div>
+        <p class="peak-name">Sleep</p>
+        <p class="peak-desc">Sleep quality is the fastest-moving indicator of lifestyle change. It impacts recovery, performance, mood, and long-term health in measurable ways.</p>
+      </div>
+      <div class="peak-card peak-custom">
+        <div class="peak-icon">🎯</div>
+        <p class="peak-name" style="color:var(--gold);">Your Fourth Peak</p>
+        <p class="peak-desc">Fully individualized. Could be stress management, cardiovascular health, habit formation, chronic condition support, or something else entirely. Defined in session one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHASED STRUCTURE -->
+  <section>
+    <p class="section-label">Program Structure</p>
+    <h2 class="section-title">A Graduated Approach</h2>
+    <div class="section-divider"></div>
+    <p class="body-text" style="margin-bottom:36px;">This program is intentionally front-loaded. Early on, time together is intensive and foundational. As individuals get established and self-sufficient, on-site frequency decreases naturally — but the monthly commitment stays consistent, because behind-the-scenes work, programming, and remote access continue throughout.</p>
+
+    <div class="phase-container">
+      <div class="phase-item phase-1">
+        <div class="phase-marker">
+          <div class="phase-dot">01</div>
+          <div class="phase-timing">Month<br/>1–2</div>
+        </div>
+        <div class="phase-body">
+          <p class="phase-title">Phase 1 — Intake & Assessment</p>
+          <p class="phase-sub">Individual 60-minute sessions with every participating team member</p>
+          <ul class="phase-list">
+            <li>Health history, goals, current status, injuries, limitations — laid on the table in full</li>
+            <li>Movement pattern screen — identifying compensation, firing inefficiencies, postural habits built over years</li>
+            <li>Review of any health data the individual is willing to share (blood work, wearables, Function Health, etc.)</li>
+            <li>Defining each person's "fourth peak" — the individualized focus area for their engagement</li>
+            <li>Team members with similar profiles may be grouped for select sessions, creating informal built-in momentum</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="phase-item phase-2">
+        <div class="phase-marker">
+          <div class="phase-dot">02</div>
+          <div class="phase-timing">Month<br/>2–3</div>
+        </div>
+        <div class="phase-body">
+          <p class="phase-title">Phase 2 — Programming & Plan Delivery</p>
+          <p class="phase-sub">Dr. Knous builds individually, then delivers in a follow-up session</p>
+          <ul class="phase-list">
+            <li>Behind-the-scenes program design based on Phase 1 findings — exercise, nutrition, sleep, and individualized fourth peak</li>
+            <li>Second one-on-one session: walk through the plan, establish baselines, set goals, and clarify expectations</li>
+            <li>Movement corrections and technique cues specific to each person's patterns introduced here</li>
+            <li>Small group training blocks (2–3 people with overlapping profiles) where appropriate</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="phase-item phase-3">
+        <div class="phase-marker">
+          <div class="phase-dot">03</div>
+          <div class="phase-timing">Month<br/>3–6</div>
+        </div>
+        <div class="phase-body">
+          <p class="phase-title">Phase 3 — Active Implementation</p>
+          <p class="phase-sub">Independent execution with coaching support and check-in touchpoints</p>
+          <ul class="phase-list">
+            <li>Individuals execute programs on their own with ongoing access to Dr. Knous via text/email</li>
+            <li>Movement video submissions for remote review and feedback between sessions</li>
+            <li>Follow-up check-ins every ~6 weeks: review data, reassess movement, refine programming</li>
+            <li>Continued group seminars — 4 to 6 per year — on high-impact topics chosen collaboratively</li>
+            <li>Anyone with significant deficiencies may need additional targeted sessions in this window</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="phase-item phase-4">
+        <div class="phase-marker">
+          <div class="phase-dot">04</div>
+          <div class="phase-timing">Month<br/>6–12+</div>
+        </div>
+        <div class="phase-body">
+          <p class="phase-title">Phase 4 — Ongoing Optimization</p>
+          <p class="phase-sub">Sustained momentum. The long game. This is where it gets really good.</p>
+          <ul class="phase-list">
+            <li>Quarterly data reviews: strength, movement quality, sleep, mood, energy — tracked against baselines</li>
+            <li>Program updates to prevent plateaus and keep progression meaningful and engaging</li>
+            <li>Potential access to SVSU lab testing for willing participants: VO2 max, BIPOD analysis, body composition</li>
+            <li>Health data integration — Function Health panels or similar as team gifts or voluntary add-ons</li>
+            <li>At this stage most individuals are self-sufficient — Dr. Knous functions as a strategic guide, not a weekly trainer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESSION TYPES -->
+  <section>
+    <p class="section-label">Session Types</p>
+    <h2 class="section-title">What Sessions Look Like</h2>
+    <div class="section-divider"></div>
+    <table class="session-table">
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Format</th>
+          <th>Duration</th>
+          <th>Frequency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-intensive">Intensive</span><br/><strong>Intake & Assessment</strong></td>
+          <td>One-on-one; health history, goals, movement screen, data review</td>
+          <td>~60 min</td>
+          <td>Once per person (Phase 1)</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-intensive">Intensive</span><br/><strong>Program Delivery</strong></td>
+          <td>One-on-one; walk through individualized plan and movement corrections</td>
+          <td>~60 min</td>
+          <td>Once per person (Phase 2)</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-ongoing">Ongoing</span><br/><strong>Check-In Session</strong></td>
+          <td>One-on-one; data review, movement reassessment, program refinement</td>
+          <td>~45 min</td>
+          <td>Every 6 weeks (Phase 3); quarterly (Phase 4)</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-group">Group</span><br/><strong>Mini Training Block</strong></td>
+          <td>2–3 people; shared movement work or focused small-group coaching</td>
+          <td>60–90 min</td>
+          <td>As needed, primarily Phases 2–3</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-seminar">Seminar</span><br/><strong>Group Presentation</strong></td>
+          <td>Full team; topic-based education on nutrition, training, habits, sleep, etc.</td>
+          <td>~60–75 min</td>
+          <td>4–6× per year throughout all phases</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-ongoing">Ongoing</span><br/><strong>Remote Access</strong></td>
+          <td>Text/email for questions, movement video review, accountability touchpoints</td>
+          <td>Async</td>
+          <td>Available throughout the engagement</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- CALENDAR & CADENCE -->
+  <section>
+    <p class="section-label">Scheduling</p>
+    <h2 class="section-title">Proposed Dates & Availability</h2>
+    <div class="section-divider"></div>
+
+    <div class="calendar-grid" style="margin-bottom:28px;">
+      <div class="calendar-card featured">
+        <p class="cal-label">Proposed Launch Seminar</p>
+        <p class="cal-date">Wednesday,<br/>June 17</p>
+        <p class="cal-time">11:00 AM</p>
+        <p class="cal-desc">Full-team group presentation to close out Dr. Knous's seminar series and formally introduce the one-on-one program. Dr. White will announce the program and open intake sign-ups immediately after.</p>
+        <span class="cal-badge">Confirm with Dr. Knous</span>
+      </div>
+      <div class="calendar-card">
+        <p class="cal-label">Ongoing Session Windows</p>
+        <p class="cal-date">Thu PM<br/>& Fri AM</p>
+        <p class="cal-time">Best availability for White Ortho</p>
+        <p class="cal-desc">Thursday afternoons and Friday mornings are the most available windows in the practice schedule. All individual intake, check-in, and training sessions are proposed to fall within these blocks. Please let us know how this aligns with your SVSU schedule — we are happy to adjust.</p>
+      </div>
+    </div>
+
+    <div class="cadence-grid">
+      <div class="cadence-card">
+        <div class="cadence-dot cadence-dot-thu">📅</div>
+        <div>
+          <p class="cadence-day">Thursday Afternoons</p>
+          <p class="cadence-window">Preferred window: ~1:00–5:00 PM</p>
+          <p class="cadence-note">Clinical pace slows Thursday afternoons, creating natural space for individual sessions without disrupting patient flow. Good for 3–4 back-to-back individual slots per visit.</p>
+        </div>
+      </div>
+      <div class="cadence-card">
+        <div class="cadence-dot cadence-dot-fri">📅</div>
+        <div>
+          <p class="cadence-day">Friday Mornings</p>
+          <p class="cadence-window">Preferred window: ~7:30 AM–12:00 PM</p>
+          <p class="cadence-note">Pre-patient or early-patient hours on Fridays offer a calm, focused environment. Well-suited for movement-based sessions, small group blocks, or more involved intake appointments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RETAINER -->
+  <section>
+    <p class="section-label">Investment</p>
+    <h2 class="section-title">Monthly Retainer Structure</h2>
+    <div class="section-divider"></div>
+    <p class="body-text" style="margin-bottom:28px;">Rather than a per-session or per-visit fee, this program operates on a monthly retainer — reflecting the reality that early months are heavily on-site intensive, while later months involve more behind-the-scenes programming, remote access, and plan maintenance. The value is consistent throughout. The on-site frequency is not.</p>
+
+    <div class="retainer-grid">
+      <div class="retainer-card highlight">
+        <p class="retainer-label">Proposed Monthly Retainer</p>
+        <p class="retainer-amount">$1,000</p>
+        <p class="retainer-period">per month · 12-month engagement</p>
+        <ul class="retainer-includes">
+          <li>All individual intake & program delivery sessions (Phases 1–2)</li>
+          <li>Ongoing one-on-one check-ins (Phases 3–4)</li>
+          <li>4–6 group seminars per year</li>
+          <li>Small group training blocks as needed</li>
+          <li>Remote text/email access between sessions</li>
+          <li>Movement video review and async feedback</li>
+          <li>Behind-the-scenes program design and research</li>
+        </ul>
+      </div>
+      <div class="retainer-card">
+        <p class="retainer-label">Year-One Investment Breakdown</p>
+        <p class="retainer-amount" style="color:var(--navy);">$12K</p>
+        <p class="retainer-period" style="color:var(--slate);">Total annual investment</p>
+        <ul class="retainer-includes">
+          <li>Covers all 11–12 team members</li>
+          <li>~$83–92 per person per month</li>
+          <li>~$1,000–1,100 per person per year</li>
+          <li>Front-loaded in visits; compounding in outcomes</li>
+          <li>Rate to be revisited collaboratively as Four Peaks grows</li>
+          <li>Year-one pricing reflects the mutual launch partnership</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLACK INTEGRATION -->
+  <section>
+    <p class="section-label">Communication & Access</p>
+    <h2 class="section-title">Bringing Dr. Knous Into Our Workspace</h2>
+    <div class="section-divider"></div>
+    <div class="slack-card">
+      <div class="slack-logo">💬</div>
+      <div>
+        <p class="slack-title">Slack — Guest / Connect Access</p>
+        <p class="slack-sub">Free for external partners · Used by all major White Ortho vendors and collaborators</p>
+        <p class="slack-desc">
+          White Orthodontics runs its team communication, KPI tracking, and partner coordination through Slack. Rather than managing this relationship through scattered texts and emails, we'd like to invite Dr. Knous into our workspace as a guest member — free of charge, zero obligation. Every dentist referral partner, lab, and key vendor we work with uses this same model.
+          <br /><br />
+          What this means in practice: one place for all scheduling, session questions, video submissions, and context — with full history preserved so no conversation ever starts from scratch.
+        </p>
+        <ul class="slack-benefits">
+          <li>Direct access to Dr. White and relevant team members in a dedicated channel</li>
+          <li>All session history, files, and communications in one searchable place</li>
+          <li>Easy coordination for scheduling, rescheduling, and quick questions</li>
+          <li>Seamless integration with the same tools the rest of the team uses daily</li>
+          <li>Free guest/Connect access — no cost or account requirements for Dr. Knous</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDIVIDUAL SIGNUP -->
+  <section>
+    <p class="section-label">Intake Logistics</p>
+    <h2 class="section-title">How Team Members Sign Up</h2>
+    <div class="section-divider"></div>
+    <div class="signup-card">
+      <p class="signup-title">Dr. Knous Picks the Tool — We'll Make It Work</p>
+      <p class="signup-desc">
+        We want to reduce friction for Dr. Knous, not add to it. Individual intake session sign-ups will be managed through whatever scheduling system Dr. Knous is most comfortable with. He simply shares a link or process, and we distribute it to the team. White Ortho has had strong success with both Notion and Slack for internal sign-ups and coordination, and either can be set up easily if helpful — but we defer to his preference entirely.
+      </p>
+      <div class="signup-options">
+        <div class="signup-option">
+          <span class="signup-option-icon">🗓️</span> Calendly (or similar booking link)
+        </div>
+        <div class="signup-option">
+          <span class="signup-option-icon">📋</span> Notion sign-up page
+        </div>
+        <div class="signup-option">
+          <span class="signup-option-icon">💬</span> Slack channel sign-up
+        </div>
+        <div class="signup-option">
+          <span class="signup-option-icon">📝</span> Simple shared form
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTICIPATION -->
+  <section>
+    <p class="section-label">Team Rollout</p>
+    <h2 class="section-title">How We'll Approach Participation</h2>
+    <div class="section-divider"></div>
+    <p class="body-text" style="margin-bottom:26px;">This program is an invitation, not a mandate. Dr. Knous expects a natural distribution of enthusiasm across the team — and that's completely okay. As early adopters build momentum and visible results, others will move along the spectrum organically.</p>
+    <div class="participation-grid">
+      <div class="part-card">
+        <p class="part-label">All In</p>
+        <div class="part-bar-outer"><div class="part-bar-inner bar-high"></div></div>
+        <p class="part-desc">Full engagement — intake, programming, check-ins, and consistent follow-through. These are the culture catalysts. Their progress becomes the pull for everyone else.</p>
+      </div>
+      <div class="part-card">
+        <p class="part-label">Medium In</p>
+        <div class="part-bar-outer"><div class="part-bar-inner bar-med"></div></div>
+        <p class="part-desc">Engages with seminars and some one-on-ones, but may not follow programming closely. Meet them where they are. Curiosity builds over time.</p>
+      </div>
+      <div class="part-card">
+        <p class="part-label">Watching</p>
+        <div class="part-bar-outer"><div class="part-bar-inner bar-low"></div></div>
+        <p class="part-desc">Attends seminars, opts out of individual sessions for now. The door stays open. The needle moves. Don't push — let them see it working.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS -->
+  <section>
+    <p class="section-label">Evaluation</p>
+    <h2 class="section-title">How We Know It's Working</h2>
+    <div class="section-divider"></div>
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-icon">💪</div>
+        <div>
+          <p class="metric-name">Physical Performance</p>
+          <p class="metric-desc">Strength benchmarks, movement quality, flexibility, and mobility tracked at intake and re-assessed every 6–12 weeks.</p>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">😴</div>
+        <div>
+          <p class="metric-name">Sleep Quality</p>
+          <p class="metric-desc">Self-reported satisfaction plus wearable data where available. One of the fastest-moving early indicators of lifestyle change.</p>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">🧠</div>
+        <div>
+          <p class="metric-name">Mood & Energy</p>
+          <p class="metric-desc">Anonymous team pulse surveys at 3, 6, and 12 months measuring subjective energy, mood, and resilience alongside baselines.</p>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">📊</div>
+        <div>
+          <p class="metric-name">Health Biomarkers</p>
+          <p class="metric-desc">For individuals who opt into lab work — Function Health panels or similar. Baseline vs. follow-up on cardiovascular, metabolic, and inflammatory markers.</p>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">🤝</div>
+        <div>
+          <p class="metric-name">Engagement & Momentum</p>
+          <p class="metric-desc">Participation rates, session show-up consistency, app usage once available, and qualitative team feedback on program value and satisfaction.</p>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">🏢</div>
+        <div>
+          <p class="metric-name">Long-Term Practice Impact</p>
+          <p class="metric-desc">Absenteeism, retention, team culture scores, and insurance cost trends. These move slowly but represent the ultimate measure of whether this investment pays.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT STEPS -->
+  <section>
+    <p class="section-label">Let's Get Moving</p>
+    <h2 class="section-title">Next Steps</h2>
+    <div class="section-divider"></div>
+    <ol class="steps-list">
+      <li>
+        <strong>Confirm the $1,000/month retainer and proposed start date</strong>
+        Both parties align on the monthly fee, a Summer 2026 start, and the expectation that pricing will be revisited collaboratively as Four Peaks grows.
+      </li>
+      <li>
+        <strong>Confirm June 17th at 11AM for the launch seminar</strong>
+        Dr. Knous presents to the full team, Dr. White closes by formally announcing the program. Intake sign-ups open immediately following.
+      </li>
+      <li>
+        <strong>Establish Thursday afternoon and Friday morning as the primary session windows</strong>
+        Dr. Knous shares any SVSU schedule constraints so we can lock in recurring availability within those blocks for the rest of the year.
+      </li>
+      <li>
+        <strong>Invite Dr. Knous to the White Ortho Slack workspace</strong>
+        We'll set up a dedicated channel and send a guest/Connect invite. Dr. Knous can also add Mickey if helpful for coordination.
+      </li>
+      <li>
+        <strong>Dr. Knous selects his preferred intake sign-up tool</strong>
+        Whether it's Calendly, Notion, a Slack channel, or something else — we'll distribute the link to the team and open slots for Phase 1 intake sessions.
+      </li>
+      <li>
+        <strong>Baseline survey before Phase 1 begins</strong>
+        A brief anonymous pre-program survey to all participating team members: current energy, sleep, exercise habits, and mood. This becomes the benchmark everything is measured against.
+      </li>
+      <li>
+        <strong>Simple consulting agreement to formalize the arrangement</strong>
+        Scope, fee, schedule, cancellation terms, and expectations — clean and simple, not corporate and complicated.
+      </li>
+    </ol>
+  </section>
+
+  <div class="disclaimer">
+    <strong>A final note:</strong> This document reflects the vision both Dr. White and Dr. Knous outlined in conversation. It is a living proposal, not a top-down contract. If anything here doesn't land right — the cadence, the pricing structure, the scope, the timeline — let's talk about it. The goal is a program that genuinely works for everyone involved, including the person making it possible.
+  </div>
+
+</div>
+
+<div class="footer">
+  <p class="footer-brand">White Orthodontics × Four Peaks Health</p>
+  <p class="footer-note">Proposal v3 — May 2026 · Prepared for mutual review</p>
+</div>
+
+</body>
+</html>
